@@ -1,0 +1,20 @@
+# 1. 核心大模型推理后端 (支持量化高速推理)
+vllm
+
+# 2. RAG 全链路开发框架
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+
+# 3. 文档解析、向量化模型与数据库组件
+pypdf
+rapidocr-onnxruntime
+modelscope[framework]
+faiss-cpu
+
+# 4. 底层隐式依赖修补 (防止特定深度学习容器报缺失环境包错)
+oss2
+datasets
+addict
+tiktoken
